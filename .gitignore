@@ -1,0 +1,12 @@
+.vs/
+.omc/
+.vscode/
+*.exe
+*.out
+*.o
+*.obj
+*.ipch
+*.db
+*.sqlite
+.DS_Store
+Thumbs.db
